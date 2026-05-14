@@ -1,0 +1,37 @@
+# ---------- General ----------
+.DS_Store
+Thumbs.db
+*.log
+
+# ---------- IDE / Editor ----------
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.tmp
+
+# ---------- Backend (.NET) ----------
+Backend/*.slnx
+Backend/.vs/
+Backend/**/bin/
+Backend/**/obj/
+Backend/**/.vs/
+Backend/TestResults/
+Backend/**/TestResults/
+
+# Local secrets/config overrides (keep base appsettings.json tracked)
+Backend/src/**/appsettings.Local.json
+Backend/src/**/appsettings.*.local.json
+
+# ---------- Frontend (React/Vite) ----------
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.vite/
+Frontend/coverage/
+Frontend/.eslintcache
+Frontend/.env.local
+Frontend/.env.*.local
+Frontend/.env
